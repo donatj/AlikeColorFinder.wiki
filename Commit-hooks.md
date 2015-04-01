@@ -16,7 +16,7 @@ do
 	buffer="$buffer\n\n$content\n\n";
 done
 
-echo "$buffer" | /usr/bin/php vendor/bin/alike --tolerance 1 $files;
+echo "$buffer" | /usr/bin/env php vendor/bin/alike --tolerance 1 $files;
 status=$?;
 
 exec 1>&2
